@@ -1,0 +1,9 @@
+.vscode/**
+src/**
+.git/**
+.github/**
+.gitignore
+**/*.map
+node_modules/@types/**
+node_modules/typescript/**
+node_modules/undici-types/**
