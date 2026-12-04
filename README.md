@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="icon.png" width="128" height="128" alt="Muse logo">
+</p>
+
 # Muse for VS Code
 
 Chat with **Muse** (Meta Muse Code) inside VS Code — and let the Muse in your
